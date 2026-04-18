@@ -1,0 +1,1 @@
+A desktop application built in Java designed to automate and manage the operations of a clothing retail store. This system focuses on inventory control, sales processing, and maintaining a smooth workflow for retail businesses.
