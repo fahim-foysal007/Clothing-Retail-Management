@@ -1,0 +1,4 @@
+shirt1--- 1 Piece----1200.0 tk.
+ shirt2----0 Piece---0.0 tk.
+ shirt3---0 Piece---0.0 tk.
+1200.0 tk Total.
